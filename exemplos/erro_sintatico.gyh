@@ -1,0 +1,5 @@
+[DECLARAR]
+a : INTEGER
+[PROGRAMA]
+a := (2 + 3
+SE a > 1 ENTAO

@@ -1,0 +1,83 @@
+========== TESTADOR GYHLANG ==========
+
+Encontrados 3 arquivos de teste.
+
+Iniciando execução dos testes...
+
+=====================================
+
+▶ Testando: L1.gyh
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    int soma;
+    int i;
+    double media;
+    int n;
+
+    printf("Digite um numero:\n");
+    scanf("%d", &n);
+    soma = 0;
+    i = 1;
+    while (i<=n) {
+        soma = soma+i;
+        i = i+1;
+    }
+    media = soma/n;
+    printf("Soma:\n");
+    printf("%d\n", soma);
+    if (soma>100) {
+        printf("Resultado grande\n");
+    } else {
+        printf("Resultado pequeno\n");
+    }
+
+    return 0;
+}
+
+  Léxica:     ✓ OK
+  Sintática:  ✓ OK
+  Semântica:  ✓ OK
+  Geração:    ✓ OK
+  Status:     SUCESSO
+
+▶ Testando: erro_semantico.gyh
+  Léxica:     ✓ OK
+  Sintática:  ✓ OK
+  Semântica:  ❌ FALHOU
+  Geração:    ⏳ PENDENTE
+  Status:     ERRO SEMÂNTICO
+  Erros:
+    - Erro Semântico: Variável 'x' já foi declarada anteriormente.
+    - Erro Semântico: Tentativa de atribuir REAL à variável 'x' do tipo INTEGER.
+    - Erro Semântico: Variável 'y' não foi declarada.
+
+▶ Testando: erro_sintatico.gyh
+ERRO SINT?TICO na linha 5:0 - missing ')' at 'SE'
+ERRO SINT?TICO na linha 5:5 - mismatched input '>' expecting {'+', '-', '*', '/', ')'}
+  Léxica:     ✓ OK
+  Sintática:  ❌ FALHOU
+  Semântica:  ⏳ PENDENTE
+  Geração:    ⏳ PENDENTE
+  Status:     ERRO SINTÁTICO
+
+=====================================
+
+========== RELATÓRIO FINAL ==========
+
+Total de Testes:        3
+Sucessos:               1 (33%)
+Falhas Léxicas:         0
+Falhas Sintáticas:      1
+Falhas Semânticas:      1
+Falhas na Geração:      0
+
+========== DETALHES DOS TESTES ==========
+
+✓ L1.gyh          → SUCESSO
+✗ erro_semantico.gyh → ERRO SEMÂNTICO
+✗ erro_sintatico.gyh → ERRO SINTÁTICO
+
+=====================================
+

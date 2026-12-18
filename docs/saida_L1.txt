@@ -1,0 +1,63 @@
+========== ANALISADOR GYH ==========
+
+Arquivo de entrada: exemplos/L1.gyh
+
+Iniciando análise léxica...
+Análise léxica concluída sem erros!
+
+Iniciando análise sintática...
+Análise sintática concluída sem erros!
+
+Iniciando análise semântica...
+
+========== TABELA DE SÍMBOLOS ==========
+VARIÁVEL             | TIPO      
+----------------------------------------
+soma                 | INTEGER   
+i                    | INTEGER   
+media                | REAL      
+n                    | INTEGER   
+========================================
+
+Análise semântica concluída sem erros!
+
+Iniciando geração de código...
+Geração de código concluída!
+
+========== CÓDIGO C GERADO ==========
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    int soma;
+    int i;
+    double media;
+    int n;
+
+    printf("Digite um numero:\n");
+    scanf("%d", &n);
+    soma = 0;
+    i = 1;
+    while (i<=n) {
+        soma = soma+i;
+        i = i+1;
+    }
+    media = soma/n;
+    printf("Soma:\n");
+    printf("%d\n", soma);
+    if (soma>100) {
+        printf("Resultado grande\n");
+    } else {
+        printf("Resultado pequeno\n");
+    }
+
+    return 0;
+}
+
+=====================================
+
+Código C salvo em: programa_gerado.c
+
+========================================
+   COMPILAÇÃO COMPLETA! SEM ERROS!
+========================================

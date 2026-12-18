@@ -1,0 +1,24 @@
+# Calcula a soma de 1 ate n e informa se o resultado e grande
+[DECLARAR]
+n : INTEGER
+i : INTEGER
+soma : INTEGER
+media : REAL
+
+[PROGRAMA]
+IMPRIMIR "Digite um numero:"
+LER n
+soma := 0
+i := 1
+ENQTO i <= n
+INICIO
+    soma := soma + i
+    i := i + 1
+FINAL
+media := soma / n
+IMPRIMIR "Soma:"
+IMPRIMIR soma
+SE soma > 100 ENTAO
+    IMPRIMIR "Resultado grande"
+SENAO
+    IMPRIMIR "Resultado pequeno"

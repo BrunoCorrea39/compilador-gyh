@@ -1,0 +1,7 @@
+# Variavel nao declarada e atribuicao de REAL em INTEGER
+[DECLARAR]
+x : INTEGER
+x : REAL
+[PROGRAMA]
+x := 2.5
+y := 3

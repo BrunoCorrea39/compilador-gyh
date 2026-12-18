@@ -1,0 +1,5 @@
+build/
+*.class
+programa_gerado.c
+prog
+prog.exe
